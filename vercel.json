@@ -5,15 +5,15 @@
   "framework": "vite",
   "regions": ["sfo1"],
   "functions": {
-    "api/games/*.ts": {
+    "api/games/**/*.ts": {
       "runtime": "node@20.x",
       "memory": 1024,
       "maxDuration": 10
     }
   },
   "env": {
-    "JAZZ_PROJECT_ID": "@jazz_project_id",
-    "JAZZ_DEPLOYMENT_DOMAIN": "@jazz_deployment_domain"
+    "UPSTASH_REDIS_REST_URL": "@upstash_redis_rest_url",
+    "UPSTASH_REDIS_REST_TOKEN": "@upstash_redis_rest_token"
   },
   "headers": [
     {

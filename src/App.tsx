@@ -1,12 +1,14 @@
 import { Routes, Route } from "react-router";
 import ThemeProvider from "./context/ThemeProvider";
-import HomePage from "./pages/HomePage";
+import { GameLobby } from "./pages/GameLobby";
+import { GamePage } from "./pages/GamePage";
 
 function App() {
   return (
     <ThemeProvider>
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={<GameLobby />} />
+        <Route path="/game/:token/:gameType" element={<GamePage />} />
       </Routes>
     </ThemeProvider>
   );
